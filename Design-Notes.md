@@ -114,19 +114,16 @@ of vehicle upgrades to get to.
  * Old Man - Ornery old man living up in Mineralville. 
  * Young Entrepreneur - Startup in Glenn Haven  
  
- # Plot
+# Plot
  
- The Competitor starts spreading bad rumors (unspecified) about you to around the various
- towns when you first arrive in Mineralville.
+The Competitor starts spreading bad rumors (unspecified) about you to around the various
+towns when you first arrive in Mineralville.
+
+You have a series of decisions to make for how to respond 
  
- The Old Man encourages you to get back at The Competitor by spreading your own rumors about him.
- 
- The next time you talk to the Christian in Fairview, she tells you about romans 12:19
- 
- From now on you have an option when interacting with the Young Entrepreneur and the Twins to spread rumors about The Competitor.`
- 
- Game Logic:
- 
+The Old Man encourages you to get back at The Competitor by spreading your own rumors about him. The Christian tells you not to.
+   
+Game Logic:
  
  * Old Man Mentions Rumors? 
    * If (!Have been notified of rumors by old man)
